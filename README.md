@@ -16,7 +16,7 @@ I build end-to-end Machine Learning, LLM/RAG, and containerized Python backend s
 | :--- | :--- | :--- | :--- |
 | **LLM Fine-Tuning & Quantization** | LoRA/PEFT fine-tuning and low-precision compression experiments | PyTorch, Hugging Face, LoRA | [Code](https://github.com/Anuj52/cs781-project) |
 | **Reinforcement Learning Suite** | Deep RL algorithms and evaluation benchmarks | Python, PyTorch | [Code](https://github.com/Anuj52/cs611-g8) |
-| **Inventory Management System** | Full-stack inventory platform with REST APIs & SQL DB | Python, FastAPI, PostgreSQL, Docker | [Code](https://github.com/Anuj52/inventory-management-system) · [Live](https://inventory-management-system-khaki-eight.vercel.app) |
+| **Inventory Management System** | Full-stack inventory platform with REST APIs & SQL DB | Python, FastAPI, PostgreSQL, Docker | [Code](https://github.com/Anuj52/inventory-management-system) · [Live](https://inventory-management-system-1-x2po.onrender.com/) |
 | **Election Analytics Dashboard** | Interactive multi-state election data visualization | TypeScript, D3.js, React | [Code](https://github.com/Anuj52/election-dashboard) · [Live](https://election-dashboard-seven.vercel.app) |
 | **SuperDoc (Open Source)** | Upstream bug fix & contribution to collaborative DOCX editor | TypeScript, Vitest | [PR #2784](https://github.com/Harbour-Enterprises/superdoc/pull/2784) |
 
